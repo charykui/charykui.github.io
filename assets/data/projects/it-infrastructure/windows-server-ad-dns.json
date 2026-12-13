@@ -1,0 +1,55 @@
+{
+  "title": "Windows Server 2025 – Active Directory & Network Services Lab",
+  "description": "Built a virtualized Windows Server environment to practise core IT infrastructure administration, including Active Directory domain services, DNS configuration and Windows client domain integration.",
+  "objective": "Develop practical experience deploying and administering a small Windows domain environment, and understand how servers, DNS and domain-joined Windows clients work together.",
+  "steps": [
+    "Installed Windows Server 2025 Standard Evaluation with Desktop Experience in Oracle VirtualBox.",
+    "Configured two network adapters: NAT for external connectivity and an Internal Network named LAB-NET for the isolated lab network.",
+    "Configured the server's internal network interface with the static IPv4 address 192.168.10.10/24.",
+    "Set up the techsolutions.local Active Directory domain and prepared the server to provide domain services.",
+    "Configured DNS for the lab, including host (A) and reverse lookup (PTR) records, then tested name resolution.",
+    "Configured a Windows 11 client with the lab network address 192.168.10.101 and the server's internal IP as its DNS server.",
+    "Successfully joined the Windows 11 client, client-01, to techsolutions.local and tested signing in with a domain account."
+  ],
+  "results": "Successfully established a working virtual lab with a Windows Server 2025 domain environment, DNS name resolution and a Windows 11 client joined to the domain. Forward and reverse DNS lookups were tested. This lab provided practical experience with server networking, domain services and centralized identity management.",
+  "findings": [
+    "The server uses separate NAT and internal-network interfaces to keep internet connectivity separate from the isolated domain lab.",
+    "The client must use the domain controller's internal IP address (192.168.10.10) for DNS to locate the Active Directory domain.",
+    "Successful domain joining depends on correct network connectivity and DNS resolution, not just having matching IP subnets."
+  ],
+  "challenges": [
+    {
+      "problem": "DNS lookups initially returned an unexpected DNS server/address because the server had multiple network adapters.",
+      "solution": "Reviewed the adapter configuration, ensured the internal lab interface and DNS settings were correct, then created and tested the required forward and reverse DNS records."
+    },
+    {
+      "problem": "A Group Policy Object was not applying as expected during initial testing.",
+      "solution": "Reviewed the GPO scope and security filtering. The policy still requires further configuration and validation, so this remains a follow-up task rather than a completed outcome."
+    }
+  ],
+  "tools": [
+    "Windows Server 2025",
+    "Windows 11",
+    "Oracle VirtualBox",
+    "Active Directory Users and Computers",
+    "DNS Manager"
+  ],
+  "technologies": [
+    "Active Directory Domain Services",
+    "DNS",
+    "IPv4",
+    "Virtualization",
+    "Windows Domain"
+  ],
+  "skills": [
+    "Windows Server Administration",
+    "Active Directory",
+    "DNS Configuration",
+    "Domain Join",
+    "Network Configuration",
+    "Troubleshooting"
+  ],
+  "date": "2026",
+  "screenshots": [],
+  "video": ""
+}
