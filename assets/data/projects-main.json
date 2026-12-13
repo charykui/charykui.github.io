@@ -13,7 +13,6 @@
       "jsonFile": "assets/data/projects/security/firewall-configuration.json"
     }
   ],
-
   "Cloud": [
     {
       "id": "azure-deployment",
@@ -28,7 +27,6 @@
       "jsonFile": "assets/data/projects/cloud/cloud-backup.json"
     }
   ],
-
   "SIEM": [
     {
       "id": "splunk",
@@ -37,7 +35,6 @@
       "jsonFile": "assets/data/projects/siem/splunk.json"
     }
   ],
-
   "Pentest": [
     {
       "id": "web-pentest",
@@ -46,13 +43,20 @@
       "jsonFile": "assets/data/projects/pentest/web-pentest.json"
     }
   ],
-
   "Vulnerability Management": [
     {
       "id": "openvas-docker",
       "title": "OpenVAS in Docker",
       "description": "Set up OpenVAS using Docker and conducted vulnerability scans.",
       "jsonFile": "assets/data/projects/vuln-management/openvas-docker.json"
+    }
+  ],
+  "IT Infrastructure": [
+    {
+      "id": "windows-server-ad-dns",
+      "title": "Windows Server 2025 – Active Directory & Network Services Lab",
+      "description": "Built a virtualized Windows Server domain environment, configured DNS and joined a Windows 11 client to Active Directory.",
+      "jsonFile": "assets/data/projects/it-infrastructure/windows-server-ad-dns.json"
     }
   ]
 }
