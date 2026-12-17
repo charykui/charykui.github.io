@@ -1,0 +1,28 @@
+{
+  "title": "Wazuh SIEM Deployment & Endpoint Security Monitoring",
+  "description": "Deployed a Wazuh SIEM environment on Ubuntu Server and enrolled a Windows 11 endpoint for centralised security monitoring.",
+  "objective": "Build a practical home SOC environment to centralise endpoint telemetry and develop hands-on experience with security event monitoring and investigation.",
+  "steps": [
+    "Deployed the Wazuh server on an Ubuntu Server virtual machine.",
+    "Accessed and verified the Wazuh dashboard from the Windows 11 host.",
+    "Installed and enrolled the Wazuh agent on the Windows 11 host to connect endpoint telemetry to the Wazuh manager."
+  ],
+  "results": "The Wazuh dashboard is accessible and one Windows 11 endpoint is enrolled. Additional endpoint enrolment, event validation and alert investigation are in progress.",
+  "tools": [
+    "Wazuh",
+    "Ubuntu Server",
+    "Windows 11",
+    "Oracle VirtualBox"
+  ],
+  "technologies": [
+    "SIEM",
+    "Endpoint monitoring",
+    "Virtualisation"
+  ],
+  "skills": [
+    "SIEM deployment",
+    "Endpoint agent enrolment",
+    "Security monitoring"
+  ],
+  "date": "2026"
+}
