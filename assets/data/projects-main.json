@@ -43,6 +43,14 @@
       "jsonFile": "assets/data/projects/siem/wazuh-home-soc.json"
     }
   ],
+  "Network Analysis": [
+    {
+      "id": "wireshark-network-traffic-analysis",
+      "title": "Network Traffic Analysis and Protocol Investigation with Wireshark",
+      "description": "Generated and captured live network traffic to inspect ICMP, TCP, DHCP, DNS, HTTP and HTTPS communications using Wireshark.",
+      "jsonFile": "assets/data/projects/network-analysis/wireshark-network-traffic-analysis.json"
+    }
+  ],
   "Pentest": [
     {
       "id": "web-pentest",
