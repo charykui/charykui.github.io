@@ -1,0 +1,36 @@
+{
+  "title": "Network Traffic Analysis and Protocol Investigation with Wireshark",
+  "description": "Generated and captured live network traffic to inspect ICMP, TCP, DHCP, DNS, HTTP and HTTPS communications using Wireshark.",
+  "objective": "Develop practical packet-analysis skills by generating network activity, capturing packets, and examining how common protocols support communication between devices and network services.",
+  "steps": [
+    "Generated live network traffic and captured packets using Wireshark.",
+    "Generated ping traffic and inspected ICMP echo requests and replies.",
+    "Examined TCP traffic, including the TCP three-way handshake (SYN, SYN-ACK and ACK).",
+    "Generated and inspected DHCP traffic associated with IP address assignment.",
+    "Filtered and examined DNS queries and responses, including domain-specific queries.",
+    "Generated web traffic and inspected HTTP requests and responses.",
+    "Examined HTTPS traffic and identified encrypted web communications and connection metadata."
+  ],
+  "results": "Successfully captured live network traffic and used Wireshark to inspect and distinguish ICMP, TCP, DHCP, DNS, HTTP and HTTPS communications. Applied display filters to isolate relevant packets and examine protocol behaviour at packet level. Screenshots and packet-capture evidence will be added to this case study.",
+  "tools": [
+    "Wireshark"
+  ],
+  "technologies": [
+    "ICMP",
+    "TCP",
+    "DHCP",
+    "DNS",
+    "HTTP",
+    "HTTPS",
+    "TCP/IP"
+  ],
+  "skills": [
+    "Live packet capture",
+    "Network traffic analysis",
+    "Protocol inspection",
+    "Wireshark display filtering",
+    "DNS analysis",
+    "TCP connection analysis"
+  ],
+  "date": "2026"
+}
