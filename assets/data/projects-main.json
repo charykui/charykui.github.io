@@ -37,10 +37,10 @@
   ],
   "SIEM": [
     {
-      "id": "splunk",
-      "title": "Splunk Log Analysis",
-      "description": "Detected anomalies in system logs with dashboards.",
-      "jsonFile": "assets/data/projects/siem/splunk.json"
+      "id": "wazuh-home-soc",
+      "title": "Wazuh SIEM Deployment & Endpoint Security Monitoring",
+      "description": "Deployed a Wazuh SIEM environment on Ubuntu Server and enrolled a Windows 11 endpoint for centralised security monitoring.",
+      "jsonFile": "assets/data/projects/siem/wazuh-home-soc.json"
     }
   ],
   "Pentest": [
